@@ -181,3 +181,30 @@ h1 {
 }
 
 [hidden] { display: none !important; }
+
+/* こすくまのくま（リンク）。上の帯の右側、タイトル「工事中」と同じ行に置く */
+.bear-link {
+  --bear-h: 28px;
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 3;
+  box-sizing: content-box;
+  width: max(44px, calc(var(--bear-h) * 360 / 247));
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.bear-link img {
+  display: block;
+  width: auto;
+  height: var(--bear-h);
+  aspect-ratio: 360 / 247;
+  -webkit-user-drag: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
